@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cold Email AI Toolkit | 30 Prompts That Get Replies | Crewless AI</title>
+    <meta name="description" content="30 AI prompts for cold outreach that actually gets replies. Write better cold emails in seconds. €19 one-time payment.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Cold Email AI Toolkit | 30 Prompts That Get Replies">
+    <meta property="og:description" content="Stop guessing. Start getting replies. 30 AI prompts for cold emails that convert.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://coldemail.getcrewless.ai">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --bg: #0a0a0a;
+            --text: #ffffff;
+            --text-muted: #a1a1aa;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --card-bg: #18181b;
+            --border: #27272a;
+            --success: #22c55e;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Header */
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        /* Hero */
+        .hero {
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            color: var(--accent);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+        
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+        
+        h1 .highlight {
+            background: linear-gradient(135deg, var(--accent) 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        
+        .cta-button:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+        
+        .cta-subtext {
+            margin-top: 12px;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+        
+        /* Problem Section */
+        .problem {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+        
+        .problem h2 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+        
+        .problem-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+        
+        .problem-card .emoji {
+            font-size: 2rem;
+            margin-bottom: 16px;
+        }
+        
+        .problem-card h3 {
+            font-size: 1.125rem;
+            margin-bottom: 8px;
+        }
+        
+        .problem-card p {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+        }
+        
+        /* What's Inside */
+        .whats-inside {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+        
+        .whats-inside h2 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        
+        .whats-inside-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 48px;
+            font-size: 1.125rem;
+        }
+        
+        .prompts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .prompt-category {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+        
+        .prompt-category h3 {
+            font-size: 1.125rem;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .prompt-category h3 span {
+            background: var(--accent);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        .prompt-list {
+            list-style: none;
+        }
+        
+        .prompt-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+        }
+        
+        .prompt-list li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+        
+        .how-it-works h2 {
+            font-size: 2rem;
+            margin-bottom: 48px;
+            text-align: center;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+        
+        .step {
+            text-align: center;
+        }
+        
+        .step-number {
+            width: 48px;
+            height: 48px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin: 0 auto 16px;
+        }
+        
+        .step h3 {
+            font-size: 1.125rem;
+            margin-bottom: 8px;
+        }
+        
+        .step p {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+        }
+        
+        /* Sample Prompt */
+        .sample {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+        
+        .sample h2 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        
+        .sample-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+        }
+        
+        .sample-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .sample-box h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+        
+        .sample-box .use-case {
+            color: var(--accent);
+            font-size: 0.875rem;
+            margin-bottom: 24px;
+        }
+        
+        .sample-box pre {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            overflow-x: auto;
+            font-size: 0.875rem;
+            line-height: 1.7;
+            color: var(--text-muted);
+        }
+        
+        .sample-box code {
+            font-family: 'SF Mono', 'Consolas', 'Liberation Mono', Menlo, monospace;
+        }
+        
+        /* Testimonial */
+        .testimonial {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        
+        .testimonial-quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto 24px;
+            line-height: 1.6;
+        }
+        
+        .testimonial-author {
+            color: var(--text-muted);
+        }
+        
+        /* Pricing */
+        .pricing {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+        
+        .pricing-card {
+            background: var(--card-bg);
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            padding: 48px;
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .pricing-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+        
+        .pricing-card .description {
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+        
+        .price {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        
+        .price-note {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+        
+        .features-list {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 32px;
+        }
+        
+        .features-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .features-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .features-list .check {
+            color: var(--success);
+            font-size: 1.25rem;
+        }
+        
+        /* FAQ */
+        .faq {
+            padding: 80px 0;
+            border-top: 1px solid var(--border);
+        }
+        
+        .faq h2 {
+            font-size: 2rem;
+            margin-bottom: 48px;
+            text-align: center;
+        }
+        
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item h3 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+        
+        .faq-item p {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            padding: 100px 0;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+        
+        .final-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+        
+        .final-cta p {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            font-size: 1.125rem;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+        
+        footer a {
+            color: var(--text-muted);
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            color: var(--text);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 0 40px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .pricing-card {
+                padding: 32px 24px;
+            }
+            
+            .price {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="https://getcrewless.ai" class="logo">Crewless <span>AI</span></a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="badge">🎯 30 AI Prompts for Cold Outreach</div>
+            <h1>Cold Emails That<br><span class="highlight">Actually Get Replies</span></h1>
+            <p class="subtitle">Stop staring at a blank screen. Get proven AI prompts that write cold emails your prospects will actually respond to.</p>
+            <a href="https://buy.stripe.com/cNi3cx94G3YTg805yM3oA04" class="cta-button">Get the Toolkit – €19</a>
+            <p class="cta-subtext">One-time payment. Instant download. Use forever.</p>
+        </div>
+    </section>
+    
+    <!-- Problem -->
+    <section class="problem">
+        <div class="container">
+            <h2>Sound familiar?</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="emoji">😫</div>
+                    <h3>Staring at a blank screen</h3>
+                    <p>You know you need to send outreach, but finding the right words feels impossible.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="emoji">🦗</div>
+                    <h3>Getting zero replies</h3>
+                    <p>Your emails disappear into the void. No opens, no clicks, no conversations.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="emoji">🤖</div>
+                    <h3>AI outputs are generic</h3>
+                    <p>You've tried ChatGPT but the emails sound like every other spam in their inbox.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="emoji">⏰</div>
+                    <h3>Wasting hours on outreach</h3>
+                    <p>Every email takes 20+ minutes to write. That's time you could spend on actual work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- What's Inside -->
+    <section class="whats-inside">
+        <div class="container">
+            <h2>What's Inside</h2>
+            <p class="whats-inside-subtitle">30 fill-in-the-blank prompts organized by situation</p>
+            <div class="prompts-grid">
+                <div class="prompt-category">
+                    <h3>📬 Initial Outreach <span>8 Prompts</span></h3>
+                    <ul class="prompt-list">
+                        <li>The Pain-Point Opener</li>
+                        <li>The Trigger Event Email</li>
+                        <li>The Mutual Connection Email</li>
+                        <li>The Competitor Comparison</li>
+                        <li>The Case Study Tease</li>
+                        <li>The Value-First Email</li>
+                        <li>The Short & Curious Email</li>
+                        <li>The Permission-Based Email</li>
+                    </ul>
+                </div>
+                <div class="prompt-category">
+                    <h3>🔄 Follow-Ups <span>8 Prompts</span></h3>
+                    <ul class="prompt-list">
+                        <li>The Bump Email</li>
+                        <li>The New Angle Follow-Up</li>
+                        <li>The Breakup Email</li>
+                        <li>The Value-Add Follow-Up</li>
+                        <li>The Social Proof Follow-Up</li>
+                        <li>The Timing Follow-Up</li>
+                        <li>The Video Follow-Up</li>
+                        <li>The Referral Follow-Up</li>
+                    </ul>
+                </div>
+                <div class="prompt-category">
+                    <h3>🛡️ Objection Handling <span>6 Prompts</span></h3>
+                    <ul class="prompt-list">
+                        <li>Handling "Not Interested"</li>
+                        <li>Handling "Too Expensive"</li>
+                        <li>Handling "Bad Timing"</li>
+                        <li>Handling "We Use [Competitor]"</li>
+                        <li>Handling "Send More Info"</li>
+                        <li>Handling "Need to Check With..."</li>
+                    </ul>
+                </div>
+                <div class="prompt-category">
+                    <h3>🔍 Personalization <span>5 Prompts</span></h3>
+                    <ul class="prompt-list">
+                        <li>Company Research Brief</li>
+                        <li>LinkedIn Profile Analysis</li>
+                        <li>Podcast/Interview Personalization</li>
+                        <li>Industry-Specific Angles</li>
+                        <li>Subject Line Generator</li>
+                    </ul>
+                </div>
+                <div class="prompt-category">
+                    <h3>⚡ Special Situations <span>3 Prompts</span></h3>
+                    <ul class="prompt-list">
+                        <li>Re-engaging Old Leads</li>
+                        <li>Post-Event Outreach</li>
+                        <li>Warm Introduction Requests</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Pick Your Prompt</h3>
+                    <p>Choose the template that matches your situation—first email, follow-up, objection, etc.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Fill In the Blanks</h3>
+                    <p>Add your prospect's details, your offer, and any relevant context.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Paste Into AI</h3>
+                    <p>Use ChatGPT, Claude, or any AI. Get a personalized, high-converting email instantly.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Send & Get Replies</h3>
+                    <p>Review, tweak if needed, and hit send. Watch your reply rates climb.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sample Prompt -->
+    <section class="sample">
+        <div class="container">
+            <h2>See a Sample Prompt</h2>
+            <p class="sample-subtitle">Here's what you're getting—specific, actionable, ready to use.</p>
+            <div class="sample-box">
+                <h3>Prompt #1: The Pain-Point Opener</h3>
+                <p class="use-case">Use when: You've identified a specific problem your prospect likely has.</p>
+                <pre><code>Write a cold email to [PROSPECT NAME], [THEIR JOB TITLE] at [COMPANY NAME].
+
+Context about them:
+- Company size: [EMPLOYEES/REVENUE]
+- Industry: [INDUSTRY]
+- Likely pain point: [SPECIFIC PROBLEM THEY FACE]
+
+Context about me:
+- My name: [YOUR NAME]
+- My company: [YOUR COMPANY]
+- What we do: [ONE SENTENCE DESCRIPTION]
+- How we solve their pain point: [SPECIFIC SOLUTION]
+- Proof/result: [ONE SPECIFIC RESULT]
+
+Write a 4-5 sentence email that:
+1. Opens with an observation about their business
+2. Connects that observation to the pain point
+3. Briefly mentions how we've solved this for similar companies
+4. Ends with a low-commitment CTA
+
+Tone: Confident but not pushy. Peer-to-peer, not salesy.</code></pre>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonial -->
+    <section class="testimonial">
+        <div class="container">
+            <p class="testimonial-quote">"I used to spend 30 minutes per email. Now I generate better emails in 30 seconds. These prompts paid for themselves with my first reply."</p>
+            <p class="testimonial-author">— Early Beta User</p>
+        </div>
+    </section>
+    
+    <!-- Pricing -->
+    <section class="pricing" id="buy">
+        <div class="container">
+            <div class="pricing-card">
+                <h2>The Cold Email AI Toolkit</h2>
+                <p class="description">Everything you need to write cold emails that convert.</p>
+                <div class="price">€19</div>
+                <p class="price-note">One-time payment. Yours forever.</p>
+                <ul class="features-list">
+                    <li><span class="check">✓</span> 30 proven AI prompt templates</li>
+                    <li><span class="check">✓</span> Works with ChatGPT, Claude, any AI</li>
+                    <li><span class="check">✓</span> Fill-in-the-blank simplicity</li>
+                    <li><span class="check">✓</span> Organized by situation</li>
+                    <li><span class="check">✓</span> Instant download (Markdown file)</li>
+                    <li><span class="check">✓</span> Free updates for life</li>
+                </ul>
+                <a href="https://buy.stripe.com/cNi3cx94G3YTg805yM3oA04" class="cta-button" style="display:block;">Buy Now – €19</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2>Questions? Answers.</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What AI tools do these work with?</h3>
+                    <p>Any AI that generates text—ChatGPT, Claude, Gemini, Llama, Copilot, etc. The prompts are universal.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do I need to be technical?</h3>
+                    <p>Nope. If you can copy, paste, and fill in blanks, you can use this. That's literally all it takes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What format do I get?</h3>
+                    <p>A Markdown file you can open in any text editor, Notion, or note-taking app. Clean and portable.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is this a subscription?</h3>
+                    <p>No. Pay once, own forever. Plus free updates when we add new prompts.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I use this for my clients?</h3>
+                    <p>Absolutely. Use it for yourself, your team, or your clients. Just don't resell the prompts themselves.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What if it doesn't work for me?</h3>
+                    <p>Email us within 7 days for a full refund. No questions asked.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Stop Writing Cold Emails That Get Ignored</h2>
+            <p>Get 30 AI prompts that turn blank screens into booked meetings.</p>
+            <a href="https://buy.stripe.com/cNi3cx94G3YTg805yM3oA04" class="cta-button">Get the Toolkit – €19</a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2024 <a href="https://getcrewless.ai">Crewless AI</a>. All rights reserved.</p>
+            <p style="margin-top: 8px;">
+                <a href="https://getcrewless.ai">Home</a> · 
+                <a href="https://aitoolkit.getcrewless.ai">Solopreneur's AI Toolkit</a> · 
+                <a href="mailto:support@getcrewless.ai">Support</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
